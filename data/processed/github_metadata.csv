@@ -1,0 +1,7 @@
+name,description,stars,forks,open_issues,language,created_at,updated_at,pushed_at
+psf/requests,"A simple, yet elegant, HTTP library.",54893,10864,264,Python,2011-02-13T18:38:17Z,2026-12-11T00:28:21Z,2026-12-07T16:54:11Z
+django/django,The Web framework for perfectionists with deadlines.,91307,35033,532,Python,2012-04-28T02:47:18Z,2026-12-11T06:34:19Z,2026-12-10T15:14:41Z
+pallets/flask,The Python micro framework for building web applications.,74702,17338,4,Python,2010-04-06T11:11:59Z,2026-12-11T02:09:19Z,2026-10-30T15:05:22Z
+numpy/numpy,The fundamental package for scientific computing with Python.,33699,13118,2240,Python,2010-09-13T23:02:39Z,2026-12-11T06:29:55Z,2026-12-11T01:45:49Z
+expressjs/express,"Fast, unopinionated, minimalist web framework for node.",69779,26174,264,JavaScript,2009-06-26T18:56:01Z,2026-12-11T06:27:33Z,2026-12-01T10:19:48Z
+lodash/lodash,"A modern JavaScript utility library delivering modularity, performance, & extras.",61289,7743,130,JavaScript,2012-04-07T04:11:46Z,2026-12-11T05:47:30Z,2026-10-01T23:04:09Z

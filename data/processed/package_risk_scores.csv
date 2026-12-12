@@ -1,0 +1,5 @@
+package,affected_vulnerabilities,unknown_package_versions,no_match_found_versions,not_checked_versions,security_score,maintenance_score,risk_score,risk_category,score_basis,security_assessment,repository,stars,open_issues,days_since_update,maintenance_data_status
+flask,0,0,7,0,0,11.78,1.77,LOW,SECURITY_AND_MAINTENANCE,NO_MATCH_FOUND_NOT_PROOF_OF_SAFETY,pallets/flask,74702,4,43,AVAILABLE
+express,0,0,68,0,0,3.01,0.45,LOW,SECURITY_AND_MAINTENANCE,NO_MATCH_FOUND_NOT_PROOF_OF_SAFETY,expressjs/express,69779,264,11,AVAILABLE
+requests,0,0,5,0,0,1.37,0.21,LOW,SECURITY_AND_MAINTENANCE,NO_MATCH_FOUND_NOT_PROOF_OF_SAFETY,psf/requests,54893,264,5,AVAILABLE
+django,0,0,3,0,0,0.55,0.08,LOW,SECURITY_AND_MAINTENANCE,NO_MATCH_FOUND_NOT_PROOF_OF_SAFETY,django/django,91307,532,2,AVAILABLE

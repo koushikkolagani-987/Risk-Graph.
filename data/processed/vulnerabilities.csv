@@ -1,0 +1,382 @@
+package,ecosystem,vulnerability_id,summary,modified,published
+requests,PyPI,GHSA-652x-xj99-gmcc,Exposure of Sensitive Information to an Unauthorized Actor in Requests,2024-10-21T22:22:54.104555Z,2022-05-14T02:09:22Z
+requests,PyPI,GHSA-9hjg-9r4m-mvj7,Requests vulnerable to .netrc credentials leak via malicious URLs,2026-10-19T20:00:04.716114530Z,2025-06-09T19:06:08Z
+requests,PyPI,GHSA-9wx4-h78v-vm56,Requests `Session` object does not verify requests after making first request with verify=False,2026-09-10T03:50:13.740879755Z,2024-05-20T20:15:00Z
+requests,PyPI,GHSA-cfj3-7x9c-4p3h,Exposure of Sensitive Information to an Unauthorized Actor in Requests,2024-10-26T22:51:23.384075Z,2022-05-17T03:49:35Z
+requests,PyPI,GHSA-gc5v-m9x4-r6x2,Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function,2026-09-10T03:50:39.207922076Z,2026-03-25T16:56:28Z
+requests,PyPI,GHSA-j8r2-6x86-q33q,Unintended leak of Proxy-Authorization header in requests,2026-09-10T03:50:01.756149727Z,2023-05-22T20:36:32Z
+requests,PyPI,GHSA-pg2w-x9wp-vw92,Python Requests Session Fixation,2024-12-01T05:57:02.796059Z,2022-05-13T01:11:23Z
+requests,PyPI,GHSA-x84v-xcm2-53pg,Insufficiently Protected Credentials in Requests,2024-10-21T21:42:55.896669Z,2018-10-29T19:06:46Z
+requests,PyPI,PYSEC-2014-13,,2023-11-08T03:57:34.760439Z,2014-10-15T14:55:00Z
+requests,PyPI,PYSEC-2014-14,,2023-11-08T03:57:34.820933Z,2014-10-15T14:55:00Z
+requests,PyPI,PYSEC-2015-17,,2026-06-10T17:02:37.461577652Z,2015-03-18T16:59:00Z
+requests,PyPI,PYSEC-2018-28,,2023-11-08T04:00:04.815794Z,2018-10-09T17:29:00Z
+requests,PyPI,PYSEC-2023-74,,2023-11-08T04:12:35.436175Z,2023-05-26T18:15:00Z
+requests,PyPI,PYSEC-2026-1872,Requests vulnerable to .netrc credentials leak via malicious URLs,2026-07-07T17:47:00.332079836Z,2026-07-07T16:02:54.151964Z
+requests,PyPI,PYSEC-2026-1873,Requests `Session` object does not verify requests after making first request with verify=False,2026-07-07T17:46:36.762141019Z,2026-07-07T11:45:42.890131Z
+requests,PyPI,PYSEC-2026-2275,,2026-07-13T07:15:43.964902190Z,2026-03-25T17:16:52.970Z
+django,PyPI,GHSA-2655-q453-22f9,Django Allows Arbitrary URL Generation,2024-09-18T19:08:46.313528Z,2022-05-17T05:10:31Z
+django,PyPI,GHSA-296w-6qhq-gf92,Django denial of service via file upload naming,2025-02-19T05:35:45.525230Z,2022-05-14T02:05:08Z
+django,PyPI,GHSA-2f9x-5v75-3qv4,Django Denial-of-service possibility in truncatechars_html and truncatewords_html template filters,2024-11-27T05:25:46.502161Z,2019-01-04T17:50:00Z
+django,PyPI,GHSA-2gwj-7jmv-h26r,SQL Injection in Django,2025-02-21T05:41:10.759178Z,2022-04-13T00:00:33Z
+django,PyPI,GHSA-2hrw-hx67-34x6,Resource exhaustion in Django,2025-03-19T15:45:19.599334Z,2023-02-15T03:30:47Z
+django,PyPI,GHSA-2m34-jcjv-45xf,XSS in Django,2024-09-20T15:46:33.021684Z,2020-06-05T16:24:28Z
+django,PyPI,GHSA-2mcm-79hx-8fxw,Django has Observable Timing Discrepancy,2026-09-10T03:50:33.805951644Z,2026-02-03T15:30:23Z
+django,PyPI,GHSA-337x-4q8g-prc5,Improper Input Validation in Django,2024-11-19T05:23:16.091248Z,2019-01-14T16:20:05Z
+django,PyPI,GHSA-33mw-q7rj-mjwj,Django has Inefficient Algorithmic Complexity,2026-09-10T03:50:59.357814374Z,2026-02-03T15:30:23Z
+django,PyPI,GHSA-37hp-765x-j95x,Django open redirect and possible XSS attack via user-supplied numeric redirect URLs,2024-09-18T16:25:30.395015Z,2019-01-04T17:50:26Z
+django,PyPI,GHSA-3f2c-jm6v-cr35,Django DNS Rebinding Vulnerability,2024-11-28T05:40:34.800491Z,2022-05-17T00:27:18Z
+django,PyPI,GHSA-3gh2-xw74-jmcw,SQL injection in Django,2026-07-09T16:56:16.012032693Z,2020-06-05T14:52:07Z
+django,PyPI,GHSA-3h9f-r86x-qvjx,Django: cache middleware may expose private responses when unrelated request cookies are present,2026-09-10T03:51:10.140141450Z,2026-07-07T15:32:57Z
+django,PyPI,GHSA-3jqw-crqj-w8qw,Denial of service in django,2024-09-16T22:45:55.497322Z,2018-07-23T19:51:35Z
+django,PyPI,GHSA-46x4-9jmv-jc8p,Django Access Restrictions Bypass ,2024-11-28T05:40:43.356101Z,2022-05-17T03:43:00Z
+django,PyPI,GHSA-4894-5vqc-6r2r,Django cross-site scripting (XSS) vulnerability in the AdminURLFieldWidget widget,2025-02-19T05:39:54.141686Z,2022-05-17T01:33:07Z
+django,PyPI,GHSA-4c42-4rxm-x6qf,Django Denial of Service Vulnerability in the authentication framework ,2024-09-18T16:07:30.280494Z,2022-05-17T04:53:45Z
+django,PyPI,GHSA-4rrr-2h4v-f3j9,Django has Inefficient Algorithmic Complexity,2026-09-10T03:50:34.146044375Z,2026-02-03T15:30:23Z
+django,PyPI,GHSA-53qw-q765-4fww,Denial-of-service in Django,2024-09-20T16:09:39.890846Z,2022-01-12T19:20:53Z
+django,PyPI,GHSA-54qj-48vx-cr9f,Django Cross-site scripting (XSS) vulnerability,2024-09-16T21:53:19Z,2022-05-01T23:48:43Z
+django,PyPI,GHSA-59w8-4wm2-4xw8,Django Image Field Vulnerable to Image Decompression Bombs,2024-09-17T15:21:12.787388Z,2022-05-17T05:12:01Z
+django,PyPI,GHSA-5h2q-4hrp-v9rr,Django vulnerable to Improper Restriction of Operations within the Bounds of a Memory Buffer,2024-09-16T21:47:22.188589Z,2022-05-17T05:12:01Z
+django,PyPI,GHSA-5hg3-6c2f-f3wr,Django open redirect,2024-09-17T15:21:46.347995Z,2018-10-04T21:58:46Z
+django,PyPI,GHSA-5hgc-2vfp-mqvc,Django vulnerable to denial-of-service attack via the urlize() and urlizetrunc() template filters,2024-10-30T19:23:43.662562Z,2024-10-08T18:33:13Z
+django,PyPI,GHSA-5hrc-gvxj-w55p,Django Uses Cache Containing Sensitive Information,2026-09-10T03:50:45.732883899Z,2026-05-05T18:33:26Z
+django,PyPI,GHSA-5j2h-h5hg-3wf8,Cross-site request forgery in Django,2026-06-28T22:56:13.551772857Z,2018-07-23T19:51:10Z
+django,PyPI,GHSA-5mf9-h53q-7mhq,Django has potential DoS via MultiPartParser through crafted multipart uploads,2026-09-10T03:50:43.008740278Z,2026-04-07T15:30:51Z
+django,PyPI,GHSA-625g-gx8c-xcmg,Django Middleware Enables Session Hijacking,2025-02-19T05:40:57.970057Z,2022-05-14T02:09:22Z
+django,PyPI,GHSA-6426-9fv3-65x8,Django has an SQL Injection issue,2026-09-10T03:50:34.261179848Z,2026-02-03T15:30:24Z
+django,PyPI,GHSA-6565-fg86-6jcx,Django Cross-site Scripting Vulnerability,2025-02-19T05:36:45.717425Z,2022-05-17T03:34:12Z
+django,PyPI,GHSA-68w8-qjq3-2gfm,Path Traversal in Django,2024-09-20T15:46:52.557962Z,2021-06-10T17:21:00Z
+django,PyPI,GHSA-6c3j-c64m-qhgq,"XSS in jQuery as used in Drupal, Backdrop CMS, and other products",2026-07-08T05:56:09.047237467Z,2019-04-26T16:29:11Z
+django,PyPI,GHSA-6c7v-2f49-8h26,Django Incorrect HTTP detection with reverse-proxy connecting via HTTPS,2024-09-18T16:26:02.265514Z,2019-07-03T20:37:25Z
+django,PyPI,GHSA-6cw3-g6wv-c2xv,Infinite Loop in Django,2024-09-20T15:47:27.155401Z,2022-02-04T00:00:26Z
+django,PyPI,GHSA-6g95-x6cj-mg4v,Django database denial-of-service with ModelMultipleChoiceField,2024-09-18T20:08:16.280518Z,2022-05-17T03:20:50Z
+django,PyPI,GHSA-6mx3-3vqg-hpp2,Django allows unprivileged users to read the password hashes of arbitrary accounts,2024-09-18T19:07:30.122563Z,2018-10-03T20:07:39Z
+django,PyPI,GHSA-6r97-cj55-9hrq,SQL Injection in Django,2025-02-21T05:50:19.980781Z,2019-08-16T14:00:34Z
+django,PyPI,GHSA-6w2r-r2m5-xq5w,Django is subject to SQL injection through its column aliases,2026-09-10T03:50:27.987884944Z,2025-09-08T18:31:31Z
+django,PyPI,GHSA-6wcr-wcqm-3mfh,Django settings leak in date template filter,2024-09-18T14:57:46.446861Z,2022-05-17T03:25:24Z
+django,PyPI,GHSA-6wgp-fwfm-mxp3,Django allows user sessions hijacking via an empty string in the session key,2024-09-17T15:22:38.801640Z,2022-05-17T03:29:56Z
+django,PyPI,GHSA-78vx-ggch-wghm,Django Allows Redirect via Data URL,2024-11-26T05:26:46.437479Z,2022-05-17T05:12:01Z
+django,PyPI,GHSA-795c-9xpc-xw6g,Django vulnerable to a denial-of-service attack,2025-11-04T21:09:52.072270Z,2024-08-07T15:30:42Z
+django,PyPI,GHSA-7fq8-4pv5-5w5c,Django cross-site scripting (XSS) attack via user-supplied redirect URLs,2024-09-18T16:08:07.646239Z,2022-05-14T02:06:51Z
+django,PyPI,GHSA-7g9h-c88w-r7h2,Directory traversal in Django,2024-09-16T22:08:49.117317Z,2018-07-23T19:52:31Z
+django,PyPI,GHSA-7h2m-m8vj-598h,Django Uses Persistent Cookies Containing Sensitive Information ,2026-09-10T03:50:46.115913440Z,2026-05-05T18:33:24Z
+django,PyPI,GHSA-7h4p-27mh-hmrw,Django Denial of service vulnerability in django.utils.encoding.uri_to_iri,2025-11-04T21:28:04.529768Z,2023-11-03T06:36:29Z
+django,PyPI,GHSA-7qfw-j7hp-v45g,Django WSGI Header Spoofing Vulnerability,2024-09-18T14:59:09.788760Z,2022-05-17T03:20:54Z
+django,PyPI,GHSA-7rp2-fm2h-wchj,Django Cross-site Scripting in AdminURLFieldWidget,2024-09-20T16:09:01.600161Z,2019-06-10T18:43:25Z
+django,PyPI,GHSA-7wph-fc4w-wqp2,Improper date handling in Django,2026-06-28T22:56:22.588793567Z,2018-07-23T19:51:59Z
+django,PyPI,GHSA-7xr5-9hcq-chf9,Django Improper Output Neutralization for Logs vulnerability,2026-09-10T03:50:25.160016024Z,2025-06-05T03:30:58Z
+django,PyPI,GHSA-8498-2h75-472j,Django denial-of-service in django.utils.html.strip_tags(),2026-09-10T03:50:56.451814675Z,2024-12-06T12:30:47Z
+django,PyPI,GHSA-89hj-xfx5-7q66,Django Reuses Cached CSRF Token,2025-04-13T23:36:44.931707Z,2022-05-17T03:07:04Z
+django,PyPI,GHSA-8c5j-9r9f-c6w8,Information disclosure in Django,2025-02-21T05:29:59.213830Z,2022-01-12T19:21:10Z
+django,PyPI,GHSA-8cjm-8mp7-r2xf,Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling,2026-09-10T03:50:48.806230224Z,2026-06-03T15:30:43Z
+django,PyPI,GHSA-8j24-cjrq-gr2m,Django has a denial-of-service possibility in strip_tags(),2026-09-10T03:50:57.424997922Z,2025-05-08T06:30:33Z
+django,PyPI,GHSA-8m3r-rv5g-fcpq,Cross-site scripting in django,2026-06-28T22:56:28.716661581Z,2018-07-23T21:01:00Z
+django,PyPI,GHSA-8p8v-wh79-9r56,Django vulnerable to Uncontrolled Resource Consumption,2026-09-10T03:50:38.233232219Z,2026-03-03T15:31:41Z
+django,PyPI,GHSA-8qcx-xf44-272x,Django: DomainNameValidator permits newline characters that may enable HTTP header injection,2026-09-10T03:51:11.070082151Z,2026-07-07T15:32:57Z
+django,PyPI,GHSA-8x94-hmjh-97hq,Django vulnerable to Reflected File Download attack,2026-02-04T02:45:55.690257Z,2022-08-11T14:49:12Z
+django,PyPI,GHSA-923m-gv2p-w5qp,Django: has_vary_header may expose cached responses when Vary values contain whitespace,2026-09-10T03:50:48.942703912Z,2026-06-03T15:30:43Z
+django,PyPI,GHSA-933h-hp56-hf7m,Django: SGI requests with a missing or understated `Content-Length` header could bypass the `DATA_UPLOAD_MAX_MEMORY_SIZE` limit,2026-09-10T03:51:01.380175265Z,2026-04-07T15:30:51Z
+django,PyPI,GHSA-95rw-fx8r-36v6,Cross-site Scripting in Django,2024-09-20T15:47:46.984048Z,2022-02-04T00:00:33Z
+django,PyPI,GHSA-9cwg-mhxf-hh59,Django cross-site scripting (XSS) vulnerability via is_safe_url function ,2025-02-19T05:40:05.352173Z,2022-05-17T00:23:23Z
+django,PyPI,GHSA-9jmf-237g-qf46,Django Path Traversal vulnerability,2026-09-10T03:50:16.421590037Z,2024-07-10T06:33:52Z
+django,PyPI,GHSA-9r8w-6x8c-6jr9,Django vulnerable to XSS on 500 pages,2024-09-18T16:07:48.238600Z,2019-01-04T17:50:34Z
+django,PyPI,GHSA-9v8h-57gv-qch6,Django vulnerable to Denial of Service via i18n middleware component,2024-11-18T16:26:20Z,2022-05-01T18:36:08Z
+django,PyPI,GHSA-9xg7-gg9m-rmq9,Django Admin Media Handler Vulnerable to Directory Traversal,2024-09-16T22:21:42.285753Z,2022-05-02T03:37:17Z
+django,PyPI,GHSA-c4qh-4vgv-qc6g,Django Denial-of-service in django.utils.text.Truncator,2024-09-20T16:24:57.221275Z,2019-08-06T01:43:29Z
+django,PyPI,GHSA-c8c8-9472-w52h,Django Cross-site scripting Vulnerability,2024-09-17T15:22:20.617264Z,2022-05-14T02:46:13Z
+django,PyPI,GHSA-cqf7-ff9h-7967,Django ReDoS in validators.URLValidator,2024-09-18T16:24:53.504285Z,2022-05-17T00:48:30Z
+django,PyPI,GHSA-crhf-3pfg-w68w, Django: GDALRaster may over-read heap memory when constructed from bytes,2026-09-10T03:51:11.475072075Z,2026-07-07T15:32:57Z
+django,PyPI,GHSA-crhm-qpjc-cm64,Django CSRF Protection Bypass,2024-11-28T05:41:24.301301Z,2022-05-14T03:55:50Z
+django,PyPI,GHSA-f6f8-9mx6-9mx2,Django vulnerable to Denial of Service,2026-09-10T03:50:16.650505458Z,2024-07-10T06:33:52Z
+django,PyPI,GHSA-f7cm-ccfp-3q4r,Django Incorrectly Validates URLs,2025-02-19T05:28:12.165802Z,2022-05-14T02:09:22Z
+django,PyPI,GHSA-fp6p-5xvw-m74f,Django User Enumeration Vulnerability,2024-09-18T14:57:57.828439Z,2022-05-17T01:09:58Z
+django,PyPI,GHSA-fr28-569j-53c4,Django Incorrect Default Permissions,2024-11-19T05:35:08.998992Z,2021-03-18T20:30:01Z
+django,PyPI,GHSA-frmv-pr5f-9mcr,Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.,2026-06-05T14:45:52.053173828Z,2025-11-05T15:31:07Z
+django,PyPI,GHSA-fvgf-6h6h-3322,Django Directory Traversal via archive.extract,2024-09-20T15:46:03.145197Z,2021-03-18T20:29:49Z
+django,PyPI,GHSA-fwr5-q9rx-294f,Improper query string handling in Django,2026-06-28T22:56:22.521053005Z,2018-07-23T19:51:40Z
+django,PyPI,GHSA-fxpg-gg9g-76gj,Cross-site scripting in django,2024-09-16T23:01:05.643092Z,2018-07-23T19:52:42Z
+django,PyPI,GHSA-g8xg-jgj6-49r3,Django is vulnerable to Denial of Service attack in formset ,2025-02-19T05:40:15.292590Z,2022-05-05T02:48:45Z
+django,PyPI,GHSA-gv98-g628-m9x5,Django Cross-site Scripting Vulnerability,2025-02-19T05:37:56.510945Z,2022-05-17T03:20:49Z
+django,PyPI,GHSA-gvg8-93h5-g6qq,Django has an SQL Injection issue,2026-09-10T03:50:35.312205758Z,2026-02-03T15:30:24Z
+django,PyPI,GHSA-h4hv-m4h4-mhwg,Django open redirect,2024-09-18T15:18:53.247955Z,2019-01-04T17:50:17Z
+django,PyPI,GHSA-h582-2pch-3xv3,Django Denial-of-service by filling session store,2024-09-18T15:29:58.218788Z,2019-07-05T21:10:39Z
+django,PyPI,GHSA-h5jv-4p7w-64jg,Django Denial-of-service in strip_tags(),2024-09-20T16:35:22.320310Z,2019-08-06T01:43:33Z
+django,PyPI,GHSA-h7pc-vwp9-298g,Django: signed cookies are vulnerable to salt namespace collisions,2026-09-10T03:50:49.784603324Z,2026-06-03T15:30:43Z
+django,PyPI,GHSA-h8gc-pgj2-vjm3,Django Denial-of-service in django.utils.text.Truncator,2025-11-04T20:42:38.556437Z,2023-11-03T06:36:30Z
+django,PyPI,GHSA-h95j-h2rv-qrg4,Django Cross-Site Request Forgery vulnerability,2024-09-16T22:22:09.722052Z,2018-07-23T19:51:19Z
+django,PyPI,GHSA-hmr4-m2h5-33qx,SQL injection in Django,2025-02-21T06:12:43.981276Z,2020-02-11T21:03:20Z
+django,PyPI,GHSA-hpr9-3m2g-3j9p,Django vulnerable to SQL injection in column aliases,2026-09-10T03:50:29.812162341Z,2025-10-01T21:31:21Z
+django,PyPI,GHSA-hvmf-r92r-27hr,Django allows unintended model editing,2024-11-19T05:33:19.050183Z,2019-12-04T21:26:28Z
+django,PyPI,GHSA-j3j3-jrfh-cm2w,Django Denial-of-service possibility with strip_tags,2024-09-18T16:08:36.203371Z,2022-05-14T02:06:52Z
+django,PyPI,GHSA-jh3w-4vvf-mjgr,Django has regular expression denial of service vulnerability in EmailValidator/URLValidator,2025-11-04T19:59:10.496692Z,2023-07-03T15:30:45Z
+django,PyPI,GHSA-jh75-99hh-qvx9,Django memory consumption vulnerability,2025-11-04T21:09:15.428452Z,2024-08-07T15:30:42Z
+django,PyPI,GHSA-jhjg-w2cp-5j44,Django DoS in django.views.static.serve,2025-02-19T05:38:18.111383Z,2022-05-17T03:20:50Z
+django,PyPI,GHSA-jrh2-hc4r-7jwx,Directory-traversal in Django,2024-09-20T12:22:54.101910Z,2022-01-12T19:21:04Z
+django,PyPI,GHSA-m6gj-h9gm-gw44,Django Incorrect Default Permissions,2024-09-18T20:08:33.242589Z,2021-03-18T20:30:13Z
+django,PyPI,GHSA-m9g8-fxxm-xg86,"Django SQL injection in HasKey(lhs, rhs) on Oracle",2026-09-10T03:50:21.669814850Z,2024-12-06T12:30:47Z
+django,PyPI,GHSA-mjgh-79qc-68w3,Django has a Race Condition vulnerability,2026-09-10T03:50:39.941187426Z,2026-03-03T15:31:41Z
+django,PyPI,GHSA-mm6v-q8q9-pgcf,Django fails to prevent reuse of a partially-initialized connection after a failed `STARTTLS` handshake,2026-09-10T03:51:08.992400956Z,2026-06-03T15:30:43Z
+django,PyPI,GHSA-mmwr-2jhp-mc7j,Django vulnerable to privilege abuse in ModelAdmin.list_editable,2026-09-10T03:50:44.924686158Z,2026-04-07T15:30:52Z
+django,PyPI,GHSA-mv8g-fhh6-6267,Django user with hardcoded password created when running tests on Oracle,2024-09-18T16:08:25.217294Z,2022-05-17T00:27:18Z
+django,PyPI,GHSA-mvfq-ggxm-9mc5,Django vulnerable to ASGI header spoofing via underscore/hyphen conflation,2026-09-10T03:50:44.836232007Z,2026-04-07T15:30:52Z
+django,PyPI,GHSA-mwm9-4648-f68q,Django has an SQL Injection issue,2026-09-10T03:50:35.459076628Z,2026-02-03T15:30:23Z
+django,PyPI,GHSA-mwv2-398h-v489,Django Improper Access Control,2026-07-06T08:11:20.992874900Z,2022-05-01T17:44:04Z
+django,PyPI,GHSA-p3fp-8748-vqfq,Django Vulnerable to Allocation of Resources Without Limits or Throttling,2026-11-04T22:45:04.156243481Z,2025-03-06T21:31:26Z
+django,PyPI,GHSA-p64x-8rxx-wf6q,Django `Trunc()` and `Extract()` database functions vulnerable to SQL Injection,2025-02-21T05:27:38.084922Z,2022-07-05T00:00:53Z
+django,PyPI,GHSA-p6m5-h7pp-v2x5,Django Regex Algorithmic Complexity Causes Denial of Service,2024-09-16T22:19:33.821208Z,2022-05-02T03:47:43Z
+django,PyPI,GHSA-p99v-5w3c-jqq9,"Django Access Control Bypass possibly leading to SSRF, RFI, and LFI attacks ",2024-09-20T16:08:23.035684Z,2021-06-10T17:21:12Z
+django,PyPI,GHSA-pgxh-wfw4-jx2v,Django denial of service via empty session record creation,2025-02-18T05:41:37.096901Z,2022-05-17T00:36:02Z
+django,PyPI,GHSA-pv4p-cwwg-4rph,Django SQL injection vulnerability,2025-11-04T21:07:59.999471Z,2024-08-07T15:30:42Z
+django,PyPI,GHSA-pw27-w7w4-9qc7,Django XSS Vulnerability,2024-09-18T16:26:00.186578Z,2022-05-17T01:09:58Z
+django,PyPI,GHSA-pwjp-ccjc-ghwg,Django vulnerable to privilege abuse in GenericInlineModelAdmin,2026-09-10T03:51:02.784353570Z,2026-04-07T15:30:52Z
+django,PyPI,GHSA-q238-5cxm-5c9h,Django GeoDjango vulnerable to denial of service through deeply nested geometry collections,2026-10-12T14:45:06.559694358Z,2026-08-04T18:31:27Z
+django,PyPI,GHSA-q2jf-h9jm-m7p4,Django contains Uncontrolled Resource Consumption via cached header,2024-09-20T15:47:43.845538Z,2023-02-01T21:30:23Z
+django,PyPI,GHSA-q5qw-4364-5hhm,Django Vulnerable to HTTP Response Splitting Attack,2025-02-19T05:41:17.309735Z,2022-05-17T00:48:30Z
+django,PyPI,GHSA-q7q2-qf2q-rw3w,Django Vulnerable to Cache Poisoning,2024-11-28T05:41:16.988361Z,2022-05-17T03:07:00Z
+django,PyPI,GHSA-q95w-c7qg-hrff,Django vulnerable to partial directory traversal via archives,2026-09-10T03:50:30.221015968Z,2025-10-01T21:31:22Z
+django,PyPI,GHSA-qc99-g3wm-hgxr,Django Arbitrary Code Execution,2026-07-06T08:11:25.188488394Z,2022-05-01T17:44:04Z
+django,PyPI,GHSA-qcgg-j2x8-h9g8,Django has a potential denial-of-service vulnerability in IPv6 validation,2026-09-10T03:50:22.125731749Z,2025-01-14T21:31:47Z
+django,PyPI,GHSA-qg2p-9jwr-mmqf,Django vulnerable to Denial of Service,2026-09-10T03:50:16.815693765Z,2024-07-10T06:33:52Z
+django,PyPI,GHSA-qm57-vhq3-3fwf,Header injection possible in Django,2024-09-20T15:33:15.953439Z,2021-06-09T17:14:51Z
+django,PyPI,GHSA-qmf9-6jqf-j8fq,Django potential denial of service vulnerability in UsernameField on Windows,2024-09-20T16:07:45.381236Z,2023-11-02T06:30:25Z
+django,PyPI,GHSA-qpc8-7fxc-cm4p,Django: UpdateCacheMiddleware may disclose private cached responses by omitting Authorization from Vary,2026-08-07T20:11:00.278926038Z,2026-06-03T15:30:42Z
+django,PyPI,GHSA-qrh7-x6fp-c2mp,XML Entity Expansion (XEE) in Django,2026-07-07T11:56:25.238206568Z,2022-05-17T05:09:40Z
+django,PyPI,GHSA-qrw5-5h28-6cmg,Django denial-of-service vulnerability in internationalized URLs,2024-09-20T15:48:03.376641Z,2022-10-16T12:00:23Z
+django,PyPI,GHSA-qw25-v68c-qjf3,Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows,2026-09-10T03:50:58.508072395Z,2025-11-05T15:31:07Z
+django,PyPI,GHSA-r28v-mw67-m5p9,Django denial-of-service possibility in urlize and urlizetrunc template filters,2024-09-18T20:09:50.350214Z,2019-01-04T17:50:07Z
+django,PyPI,GHSA-r3xc-prgr-mg9p,Django bypasses validation when using one form field to upload multiple files,2025-02-21T05:31:37.748535Z,2023-05-07T03:30:17Z
+django,PyPI,GHSA-r5cj-wv24-92p5,Django cross-site request forgery (CSRF) vulnerability,2024-09-16T22:32:44Z,2022-05-02T00:05:00Z
+django,PyPI,GHSA-r7w6-p47g-vj53,Django Data leakage via admin history log,2025-02-19T05:36:32.346653Z,2022-05-05T02:48:46Z
+django,PyPI,GHSA-r836-hh6v-rg5g,Django vulnerable to denial-of-service attack,2025-11-04T20:53:10.008887Z,2024-08-07T15:30:42Z
+django,PyPI,GHSA-rf4j-j272-fj86,Django vulnerable to information leakage in AuthenticationForm,2024-09-18T20:08:51.348160Z,2018-10-03T21:13:54Z
+django,PyPI,GHSA-rm2j-x595-q9cj,Django Vulnerable to Cache Poisoning,2024-09-16T22:47:39.460622Z,2022-05-14T03:49:36Z
+django,PyPI,GHSA-rqw2-ghq9-44m7,Django is vulnerable to SQL injection in column aliases,2026-09-10T03:50:58.796518425Z,2025-12-02T18:30:35Z
+django,PyPI,GHSA-rrqc-c2jx-6jgv,Django allows enumeration of user e-mail addresses,2026-07-07T17:57:34.018251439Z,2024-10-08T18:33:13Z
+django,PyPI,GHSA-rvq6-mrpv-m6rm,Code Injection in Django,2025-04-13T23:39:17.634721Z,2022-05-17T03:07:04Z
+django,PyPI,GHSA-rw75-m7gp-92m3,Django data leakage via querystring manipulation in admin,2024-09-18T16:24:53.895090Z,2022-05-14T02:09:22Z
+django,PyPI,GHSA-rxjp-mfm9-w4wr,Path Traversal in Django,2024-09-20T15:33:18.289155Z,2021-06-04T21:15:56Z
+django,PyPI,GHSA-v6rh-hp5x-86rv,Potential bypass of an upstream access control based on URL paths in Django,2024-11-19T05:35:04.095106Z,2021-12-09T19:09:37Z
+django,PyPI,GHSA-v9qg-3j8p-r63v,Uncontrolled Recursion in Django,2024-09-20T16:35:02.132194Z,2019-08-06T01:43:31Z
+django,PyPI,GHSA-vfq6-hq5r-27r6,Django Potential account hijack via password reset form,2024-09-20T15:24:05.816291Z,2020-01-16T22:35:12Z
+django,PyPI,GHSA-vjjp-9r83-22rc,Django Directory Traversal via ssi template tag,2024-09-18T19:09:03.440288Z,2022-05-17T04:56:46Z
+django,PyPI,GHSA-vm8q-m57g-pff3,Regular expression denial-of-service in Django,2026-09-10T03:50:10.784705170Z,2024-03-15T21:30:43Z
+django,PyPI,GHSA-vq3h-3q7v-9prw,Django Allows Open Redirects,2025-02-19T05:38:07.914072Z,2022-05-14T02:09:43Z
+django,PyPI,GHSA-vrcr-9hj9-jcg6,Django is vulnerable to DoS via XML serializer text extraction,2026-09-10T03:50:32.172789182Z,2025-12-02T18:30:35Z
+django,PyPI,GHSA-w24h-v9qh-8gxj,SQL Injection in Django,2025-02-21T05:41:01.294618Z,2022-04-13T00:00:33Z
+django,PyPI,GHSA-w26r-rmm8-9c29,Django has an Improper Handling of Length Parameter Inconsistency,2026-09-10T03:51:07.187650691Z,2026-05-05T18:33:26Z
+django,PyPI,GHSA-wh4h-v3f2-r2pp,Uncontrolled Memory Consumption in Django,2025-02-21T05:27:55.519642Z,2019-02-12T15:36:37Z
+django,PyPI,GHSA-wpjr-j57x-wxfw,Data leakage via cache key collision in Django,2024-11-19T05:38:34.283599Z,2020-06-05T16:20:44Z
+django,PyPI,GHSA-wqfg-m96j-85vm,Django Potential Denial of Service (DoS) on Windows ,2025-09-25T09:27:20.004567Z,2025-04-02T15:31:37Z
+django,PyPI,GHSA-wqjj-hx84-v449,Django Vulnerable to MySQL Injection,2025-04-13T23:38:33.070493Z,2022-05-17T03:07:04Z
+django,PyPI,GHSA-wvqv-fj8w-qmhm,Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing,2026-10-01T17:56:17.845009416Z,2026-08-04T18:31:27Z
+django,PyPI,GHSA-wxg3-mfph-qg9w,Django Might Allow CSRF Requests via URL Verification,2024-09-16T22:47:59.430354Z,2022-05-14T03:49:36Z
+django,PyPI,GHSA-x38m-486c-2wr9,Denial-of-service possibility in logout() view by filling session store,2024-11-28T05:41:54.627337Z,2022-05-17T03:16:12Z
+django,PyPI,GHSA-x64m-686f-fmm3,XML External Entity (XXE) in Django,2026-07-07T11:56:30.206555722Z,2022-05-17T05:09:39Z
+django,PyPI,GHSA-x7q2-wr7g-xqmf,Django vulnerable to user enumeration attack,2026-09-10T03:50:17.174731385Z,2024-07-10T06:33:52Z
+django,PyPI,GHSA-x88j-93vc-wpmp,Session manipulation in Django,2024-09-16T23:21:50.280076Z,2018-07-23T19:52:39Z
+django,PyPI,GHSA-xgxc-v2qg-chmh,Directory Traversal in Django,2024-09-20T16:08:04.482170Z,2021-04-08T18:11:48Z
+django,PyPI,GHSA-xpfp-f569-q3p2,SQL Injection in Django,2025-02-21T05:30:56.014475Z,2021-09-22T17:34:49Z
+django,PyPI,GHSA-xxj9-f6rv-m3x4,Django denial-of-service attack in the intcomma template filter,2026-09-10T03:50:00.266161562Z,2024-02-07T00:30:25Z
+django,PyPI,PYSEC-2007-1,,2026-06-10T17:00:50.439645849Z,2007-10-30T19:46:00Z
+django,PyPI,PYSEC-2008-1,,2026-06-10T17:00:50.623498791Z,2008-05-23T15:32:00Z
+django,PyPI,PYSEC-2008-2,,2026-06-10T17:00:50.671945584Z,2008-09-04T17:41:00Z
+django,PyPI,PYSEC-2009-3,,2026-06-10T17:00:50.942297520Z,2009-08-04T16:30:00Z
+django,PyPI,PYSEC-2009-4,,2026-06-10T17:00:51.151045095Z,2009-10-13T10:30:00Z
+django,PyPI,PYSEC-2010-12,,2023-11-08T03:56:56.942182Z,2010-09-14T19:00:00Z
+django,PyPI,PYSEC-2011-1,,2023-11-08T03:57:01.198036Z,2011-10-19T10:55:00Z
+django,PyPI,PYSEC-2011-10,,2026-06-28T22:56:13.551772857Z,2011-02-14T21:00:00Z
+django,PyPI,PYSEC-2011-11,,2026-06-28T22:56:28.716661581Z,2011-02-14T21:00:00Z
+django,PyPI,PYSEC-2011-12,,2023-11-08T03:56:58.477620Z,2011-02-14T21:00:00Z
+django,PyPI,PYSEC-2011-2,,2023-11-08T03:57:01.258533Z,2011-10-19T10:55:00Z
+django,PyPI,PYSEC-2011-3,,2026-06-10T17:00:52.434191453Z,2011-10-19T10:55:00Z
+django,PyPI,PYSEC-2011-4,,2026-06-10T17:00:52.472886570Z,2011-10-19T10:55:00Z
+django,PyPI,PYSEC-2011-5,,2023-11-08T03:57:01.444138Z,2011-10-19T10:55:00Z
+django,PyPI,PYSEC-2011-8,,2026-06-28T22:56:22.521053005Z,2011-01-10T20:00:00Z
+django,PyPI,PYSEC-2011-9,,2026-06-28T22:56:22.588793567Z,2011-01-10T20:00:00Z
+django,PyPI,PYSEC-2012-2,,2026-06-10T17:00:52.463790664Z,2012-07-31T17:55:00Z
+django,PyPI,PYSEC-2012-3,,2026-06-10T17:00:53.780815757Z,2012-07-31T17:55:00Z
+django,PyPI,PYSEC-2012-4,,2026-06-10T17:00:53.770139611Z,2012-07-31T17:55:00Z
+django,PyPI,PYSEC-2012-7,,2026-06-10T17:00:53.800785285Z,2012-11-18T23:55:00Z
+django,PyPI,PYSEC-2013-16,,2026-06-10T17:00:46.230390212Z,2013-05-02T14:55:00Z
+django,PyPI,PYSEC-2013-17,,2026-06-10T17:00:47.476398892Z,2013-05-02T14:55:00Z
+django,PyPI,PYSEC-2013-18,,2026-06-10T17:00:54.257126940Z,2013-09-23T20:55:00Z
+django,PyPI,PYSEC-2013-19,,2026-06-10T17:00:48.098376667Z,2013-10-04T17:55:00Z
+django,PyPI,PYSEC-2013-20,,2026-06-10T17:00:53.133838023Z,2013-09-16T19:14:00Z
+django,PyPI,PYSEC-2013-21,,2026-06-10T17:00:53.791897022Z,2013-10-04T17:55:00Z
+django,PyPI,PYSEC-2014-1,,2026-06-10T17:00:53.822181371Z,2014-04-23T15:55:00Z
+django,PyPI,PYSEC-2014-19,,2026-06-10T17:00:53.784958064Z,2014-05-16T15:55:00Z
+django,PyPI,PYSEC-2014-2,,2026-06-10T17:00:53.789170463Z,2014-04-23T15:55:00Z
+django,PyPI,PYSEC-2014-20,,2026-06-10T17:00:46.248439653Z,2014-05-16T15:55:00Z
+django,PyPI,PYSEC-2014-3,,2026-06-10T17:00:56.143040458Z,2014-04-23T15:55:00Z
+django,PyPI,PYSEC-2014-4,,2026-06-10T17:00:56.263165932Z,2014-08-26T14:55:00Z
+django,PyPI,PYSEC-2014-5,,2026-06-10T17:00:56.261190675Z,2014-08-26T14:55:00Z
+django,PyPI,PYSEC-2014-6,,2026-06-10T17:00:56.712863957Z,2014-08-26T14:55:00Z
+django,PyPI,PYSEC-2014-7,,2026-06-10T17:00:56.928745854Z,2014-08-26T14:55:00Z
+django,PyPI,PYSEC-2015-10,,2026-06-10T17:00:55.930225660Z,2015-07-14T17:59:00Z
+django,PyPI,PYSEC-2015-11,,2026-06-10T17:00:57.035450367Z,2015-12-07T20:59:00Z
+django,PyPI,PYSEC-2015-18,,2026-06-10T17:00:57.378565727Z,2015-03-25T14:59:00Z
+django,PyPI,PYSEC-2015-19,,2026-06-10T17:00:58.434252669Z,2015-06-02T14:59:00Z
+django,PyPI,PYSEC-2015-20,,2023-11-08T03:57:55.905703Z,2015-07-14T17:59:00Z
+django,PyPI,PYSEC-2015-21,,2026-06-10T17:00:58.438132046Z,2015-07-14T17:59:00Z
+django,PyPI,PYSEC-2015-22,,2026-06-10T17:00:58.840111987Z,2015-08-24T14:59:00Z
+django,PyPI,PYSEC-2015-23,,2026-06-10T17:00:59.416712255Z,2015-08-24T14:59:00Z
+django,PyPI,PYSEC-2015-4,,2026-06-10T17:01:01.208368830Z,2015-01-16T16:59:00Z
+django,PyPI,PYSEC-2015-5,,2026-06-10T17:01:01.511638044Z,2015-01-16T16:59:00Z
+django,PyPI,PYSEC-2015-6,,2026-06-10T17:00:59.389845238Z,2015-01-16T16:59:00Z
+django,PyPI,PYSEC-2015-7,,2026-06-10T17:00:59.584938216Z,2015-01-16T16:59:00Z
+django,PyPI,PYSEC-2015-8,,2026-06-10T17:00:59.936539196Z,2015-03-12T14:59:00Z
+django,PyPI,PYSEC-2015-9,,2026-06-10T17:01:00.424905034Z,2015-03-25T14:59:00Z
+django,PyPI,PYSEC-2016-14,,2026-06-10T17:01:00.631715422Z,2016-02-08T19:59:00Z
+django,PyPI,PYSEC-2016-15,,2026-06-10T17:01:00.604685674Z,2016-04-08T15:59:00Z
+django,PyPI,PYSEC-2016-16,,2026-06-10T17:01:00.699412456Z,2016-04-08T15:59:00Z
+django,PyPI,PYSEC-2016-17,,2026-06-10T17:01:00.937218824Z,2016-12-09T20:59:00Z
+django,PyPI,PYSEC-2016-18,,2026-06-10T17:00:59.574929476Z,2016-12-09T20:59:00Z
+django,PyPI,PYSEC-2016-2,,2026-06-10T17:00:59.904574302Z,2016-08-05T15:59:00Z
+django,PyPI,PYSEC-2016-3,,2026-06-10T17:01:01.849419464Z,2016-10-03T18:59:00Z
+django,PyPI,PYSEC-2017-10,,2023-11-08T03:59:24.075955Z,2017-04-04T17:59:00Z
+django,PyPI,PYSEC-2017-44,,2023-11-08T03:58:54.215558Z,2017-09-07T13:29:00Z
+django,PyPI,PYSEC-2017-9,,2023-11-08T03:59:24.015077Z,2017-04-04T17:59:00Z
+django,PyPI,PYSEC-2018-2,,2023-11-08T03:59:55.770463Z,2018-08-03T17:29:00Z
+django,PyPI,PYSEC-2018-3,,2023-11-08T04:00:02.548230Z,2018-10-02T18:29:00Z
+django,PyPI,PYSEC-2018-4,,2023-11-08T04:00:21.087397Z,2018-02-05T03:29:00Z
+django,PyPI,PYSEC-2018-5,,2023-11-08T04:00:22.813615Z,2018-03-09T20:29:00Z
+django,PyPI,PYSEC-2018-6,,2023-11-08T04:00:22.875849Z,2018-03-09T20:29:00Z
+django,PyPI,PYSEC-2019-10,,2023-11-08T04:01:06.373410Z,2019-07-01T14:15:00Z
+django,PyPI,PYSEC-2019-11,,2023-11-08T04:01:09.281488Z,2019-08-02T15:15:00Z
+django,PyPI,PYSEC-2019-12,,2023-11-08T04:01:09.343031Z,2019-08-02T15:15:00Z
+django,PyPI,PYSEC-2019-13,,2023-11-08T04:01:09.403667Z,2019-08-09T13:15:00Z
+django,PyPI,PYSEC-2019-14,,2023-11-08T04:01:09.464696Z,2019-08-02T15:15:00Z
+django,PyPI,PYSEC-2019-15,,2023-11-08T04:01:27.740072Z,2019-12-02T14:15:00Z
+django,PyPI,PYSEC-2019-16,,2023-11-08T04:01:29.652595Z,2019-12-18T19:15:00Z
+django,PyPI,PYSEC-2019-17,,2023-11-08T04:01:33.792727Z,2019-01-09T23:29:00Z
+django,PyPI,PYSEC-2019-18,,2023-11-08T04:01:38.061202Z,2019-02-11T13:29:00Z
+django,PyPI,PYSEC-2019-79,,2023-11-08T04:01:03.504446Z,2019-06-03T17:29:00Z
+django,PyPI,PYSEC-2020-31,,2023-12-06T01:00:04.827501Z,2020-06-03T14:15:00Z
+django,PyPI,PYSEC-2020-32,,2023-12-06T01:00:11.037950Z,2020-06-03T14:15:00Z
+django,PyPI,PYSEC-2020-33,,2023-12-06T01:00:24.074093Z,2020-09-01T13:15:00Z
+django,PyPI,PYSEC-2020-34,,2023-12-06T01:00:24.135957Z,2020-09-01T13:15:00Z
+django,PyPI,PYSEC-2020-35,,2023-12-06T01:00:38.606116Z,2020-02-03T12:15:00Z
+django,PyPI,PYSEC-2020-36,,2026-07-09T16:56:16.012032693Z,2020-03-05T15:15:00Z
+django,PyPI,PYSEC-2021-109,,2023-12-06T01:01:17.903404Z,2021-07-02T10:15:00Z
+django,PyPI,PYSEC-2021-439,,2023-12-06T01:01:41.266810Z,2021-12-08T00:15:00Z
+django,PyPI,PYSEC-2021-6,,2023-12-06T01:01:01.677077Z,2021-04-06T15:15:00Z
+django,PyPI,PYSEC-2021-7,,2023-12-06T01:01:11.745914Z,2021-05-05T15:15:00Z
+django,PyPI,PYSEC-2021-8,,2023-12-06T01:01:13.553156Z,2021-05-06T16:15:00Z
+django,PyPI,PYSEC-2021-9,,2023-12-06T01:01:15.916389Z,2021-02-02T07:15:00Z
+django,PyPI,PYSEC-2021-98,,2023-12-06T01:01:16.755410Z,2021-06-08T18:15:00Z
+django,PyPI,PYSEC-2021-99,,2023-12-06T01:01:16.815257Z,2021-06-08T18:15:00Z
+django,PyPI,PYSEC-2022-1,,2023-12-06T01:01:43.028018Z,2022-01-05T00:15:00Z
+django,PyPI,PYSEC-2022-19,,2023-12-06T01:01:58.226668Z,2022-02-03T02:15:00Z
+django,PyPI,PYSEC-2022-190,,2023-12-06T01:02:11.594317Z,2022-04-12T05:15:00Z
+django,PyPI,PYSEC-2022-191,,2023-12-06T01:02:11.666037Z,2022-04-12T05:15:00Z
+django,PyPI,PYSEC-2022-2,,2023-12-06T01:01:43.088680Z,2022-01-05T00:15:00Z
+django,PyPI,PYSEC-2022-20,,2023-12-06T01:02:02.697371Z,2022-02-03T02:15:00Z
+django,PyPI,PYSEC-2022-213,,2023-12-06T01:02:23.703337Z,2022-07-04T16:15:00Z
+django,PyPI,PYSEC-2022-245,,2025-01-14T11:27:04.205746Z,2022-08-03T14:15:00Z
+django,PyPI,PYSEC-2022-3,,2023-12-06T01:01:43.819827Z,2022-01-05T00:15:00Z
+django,PyPI,PYSEC-2022-304,,2026-06-10T17:01:02.167352048Z,2022-10-16T06:15:00Z
+django,PyPI,PYSEC-2023-100,,2026-06-10T17:01:02.152157540Z,2023-07-03T13:15:00Z
+django,PyPI,PYSEC-2023-12,,2026-06-10T17:01:02.189898268Z,2023-02-01T19:15:00Z
+django,PyPI,PYSEC-2023-13,,2026-06-10T17:01:02.618509676Z,2023-02-15T01:15:00Z
+django,PyPI,PYSEC-2023-222,,2026-06-10T17:01:02.672946253Z,2023-11-02T06:15:00Z
+django,PyPI,PYSEC-2023-225,,2026-06-10T17:01:02.864153219Z,2023-11-03T05:15:00Z
+django,PyPI,PYSEC-2023-226,,2026-06-10T17:01:03.986909758Z,2023-11-03T05:15:00Z
+django,PyPI,PYSEC-2023-61,,2026-06-10T17:00:52.468237476Z,2023-05-07T02:15:00Z
+django,PyPI,PYSEC-2024-102,,2026-06-10T17:00:52.437805812Z,2024-10-08T16:15:00Z
+django,PyPI,PYSEC-2024-156,,2026-06-10T17:00:52.527504532Z,2024-12-06T12:15:17Z
+django,PyPI,PYSEC-2024-157,,2026-06-10T17:00:52.480540453Z,2024-12-06T12:15:18Z
+django,PyPI,PYSEC-2024-28,,2026-06-10T17:01:04.400725588Z,2024-02-06T22:16:00Z
+django,PyPI,PYSEC-2024-47,,2026-06-10T17:01:04.763038493Z,2024-03-15T20:15:00Z
+django,PyPI,PYSEC-2024-56,,2026-06-10T17:01:04.708542212Z,2024-07-10T05:15:00Z
+django,PyPI,PYSEC-2024-57,,2026-06-10T17:01:04.710360529Z,2024-07-10T05:15:00Z
+django,PyPI,PYSEC-2024-58,,2026-06-10T17:01:05.255740692Z,2024-07-10T05:15:00Z
+django,PyPI,PYSEC-2024-59,,2026-06-10T17:01:05.284389569Z,2024-07-10T05:15:00Z
+django,PyPI,PYSEC-2024-67,,2026-06-10T17:01:05.483203960Z,2024-08-07T15:15:00Z
+django,PyPI,PYSEC-2024-68,,2026-06-10T17:01:05.944937202Z,2024-08-07T15:15:00Z
+django,PyPI,PYSEC-2024-69,,2026-06-10T17:01:06.151285958Z,2024-08-07T15:15:00Z
+django,PyPI,PYSEC-2024-70,,2026-06-10T17:01:06.157884210Z,2024-08-07T15:15:00Z
+django,PyPI,PYSEC-2025-1,,2026-06-10T17:01:06.456982450Z,2025-01-14T19:15:32Z
+django,PyPI,PYSEC-2025-104,,2026-06-10T17:01:10.795657512Z,2025-12-02T16:15:53.907Z
+django,PyPI,PYSEC-2025-105,,2026-06-10T17:01:10.893593582Z,2025-09-03T21:15:32.850Z
+django,PyPI,PYSEC-2025-106,,2026-06-10T17:01:10.861599705Z,2025-10-01T19:15:36.487Z
+django,PyPI,PYSEC-2025-107,,2026-06-10T17:01:06.431713063Z,2025-11-05T15:15:40.940Z
+django,PyPI,PYSEC-2025-108,,2026-06-10T17:01:06.455997404Z,2025-11-05T15:15:41.080Z
+django,PyPI,PYSEC-2025-109,,2026-06-10T17:01:07.160526356Z,2025-12-02T16:15:56.013Z
+django,PyPI,PYSEC-2025-13,,2026-06-10T17:01:07.355708572Z,2025-03-06T19:15:27Z
+django,PyPI,PYSEC-2025-14,,2026-06-10T17:01:07.408374749Z,2025-04-02T13:15:44Z
+django,PyPI,PYSEC-2025-37,,2026-06-10T17:01:07.572279246Z,2025-05-08T04:17:18Z
+django,PyPI,PYSEC-2025-47,,2026-06-10T17:01:07.635650740Z,2025-06-05T03:15:25Z
+django,PyPI,PYSEC-2026-1296,Django vulnerable to partial directory traversal via archives,2026-07-07T17:56:06.860268560Z,2026-07-07T16:03:06.157235Z
+django,PyPI,PYSEC-2026-1297,Django allows enumeration of user e-mail addresses,2026-07-07T17:57:34.018251439Z,2026-07-07T14:34:42.697597Z
+django,PyPI,PYSEC-2026-197,,2026-08-10T11:00:08.312914757Z,2026-06-03T14:16:41.247Z
+django,PyPI,PYSEC-2026-198,,2026-08-10T11:00:08.292571596Z,2026-06-03T14:16:44.983Z
+django,PyPI,PYSEC-2026-199,,2026-08-10T11:00:08.352389982Z,2026-06-03T14:16:46.483Z
+django,PyPI,PYSEC-2026-200,,2026-07-23T15:00:11.066347895Z,2026-06-03T14:16:47.087Z
+django,PyPI,PYSEC-2026-201,,2026-08-10T11:00:08.360690652Z,2026-06-03T14:16:47.650Z
+django,PyPI,PYSEC-2026-2090,,2026-08-10T11:00:08.208712398Z,2026-07-07T15:16:47.447Z
+django,PyPI,PYSEC-2026-2091,,2026-08-10T11:00:08.197050397Z,2026-07-07T15:16:48.453Z
+django,PyPI,PYSEC-2026-2092,,2026-08-10T11:00:08.218338646Z,2026-07-07T15:16:48.583Z
+django,PyPI,PYSEC-2026-2448,Django vulnerable to Uncontrolled Resource Consumption,2026-07-13T16:43:46.393614233Z,2026-07-13T14:36:40.418771Z
+django,PyPI,PYSEC-2026-2449,Django has a Race Condition vulnerability,2026-07-13T16:43:07.500515012Z,2026-07-13T14:36:40.566428Z
+django,PyPI,PYSEC-2026-3717,,2026-10-01T17:15:02.507678321Z,2026-08-04T17:16:46.593Z
+django,PyPI,PYSEC-2026-4035,Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing,2026-10-01T17:56:17.845009416Z,2026-10-01T16:38:29.178928Z
+django,PyPI,PYSEC-2026-42,,2026-06-10T17:01:07.622118437Z,2026-02-03T15:16:11.593Z
+django,PyPI,PYSEC-2026-43,,2026-06-10T17:01:08.505062593Z,2026-02-03T15:16:11.750Z
+django,PyPI,PYSEC-2026-44,,2026-06-10T17:01:08.612575720Z,2026-02-03T15:16:13.433Z
+django,PyPI,PYSEC-2026-45,,2026-06-10T17:01:08.611560262Z,2026-02-03T15:16:13.570Z
+django,PyPI,PYSEC-2026-46,,2026-06-10T17:01:09.620749642Z,2026-02-03T15:16:13.703Z
+django,PyPI,PYSEC-2026-47,,2026-06-10T17:01:10.011875935Z,2026-02-03T15:16:13.833Z
+django,PyPI,PYSEC-2026-48,,2026-06-10T17:01:10.011691805Z,2026-04-07T15:17:39.220Z
+django,PyPI,PYSEC-2026-49,,2026-06-10T17:01:10.294150611Z,2026-04-07T15:17:39.393Z
+django,PyPI,PYSEC-2026-50,,2026-06-10T17:01:10.755641375Z,2026-05-05T16:16:12.383Z
+django,PyPI,PYSEC-2026-51,,2026-06-10T17:01:10.789764702Z,2026-04-07T15:17:46.353Z
+django,PyPI,PYSEC-2026-52,,2026-06-10T17:01:11.162256354Z,2026-04-07T15:17:46.500Z
+django,PyPI,PYSEC-2026-53,,2026-06-10T17:01:11.195676818Z,2026-04-07T15:17:46.650Z
+django,PyPI,PYSEC-2026-54,,2026-06-10T17:01:11.258204769Z,2026-05-05T16:16:17.740Z
+django,PyPI,PYSEC-2026-55,,2026-06-10T17:01:11.904137008Z,2026-05-05T16:16:18.227Z
+django,PyPI,PYSEC-2026-628,"XSS in jQuery as used in Drupal, Backdrop CMS, and other products",2026-07-06T08:11:04.714032155Z,2026-07-02T14:13:09.430399Z
+django,PyPI,PYSEC-2026-629,Django Improper Access Control,2026-07-06T08:00:11.820294769Z,2026-07-02T14:13:19.912742Z
+django,PyPI,PYSEC-2026-630,Django Arbitrary Code Execution,2026-07-06T08:00:11.808832399Z,2026-07-02T14:13:20.006998Z
+django,PyPI,PYSEC-2026-801,XML Entity Expansion (XEE) in Django,2026-07-07T11:45:45.080373502Z,2026-07-06T08:03:27.156164Z
+django,PyPI,PYSEC-2026-802,XML External Entity (XXE) in Django,2026-07-07T11:45:45.538131616Z,2026-07-06T08:03:27.102866Z
+flask,PyPI,GHSA-4grg-w6v8-c28g,Flask uses fallback key instead of current signing key,2026-09-10T03:50:24.238504042Z,2025-05-13T20:25:26Z
+flask,PyPI,GHSA-562c-5r94-xh97,Flask is vulnerable to Denial of Service via incorrect encoding of JSON data,2025-02-21T05:29:40.872529Z,2018-08-23T19:10:40Z
+flask,PyPI,GHSA-5wv5-4vpf-pj6m,Pallets Project Flask is vulnerable to Denial of Service via Unexpected memory usage,2024-09-20T21:24:25.140560Z,2019-07-19T16:12:46Z
+flask,PyPI,GHSA-68rp-wp8r-4726,Flask session does not add `Vary: Cookie` header when accessed in some ways,2026-09-10T03:49:54.354981590Z,2026-02-19T20:45:41Z
+flask,PyPI,GHSA-m2qf-hxjv-5gpq,Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header,2026-09-10T03:50:01.763387498Z,2023-05-01T19:22:20Z
+flask,PyPI,PYSEC-2018-66,,2023-11-08T03:59:39.887416Z,2018-08-20T19:31:00Z
+flask,PyPI,PYSEC-2019-179,,2023-11-08T04:00:40.602062Z,2019-07-17T14:15:00Z
+flask,PyPI,PYSEC-2023-62,,2023-11-08T04:12:28.231927Z,2023-05-02T18:15:00Z
+flask,PyPI,PYSEC-2026-1377,Flask uses fallback key instead of current signing key,2026-07-07T17:47:38.870624830Z,2026-07-07T16:02:52.410162Z
+flask,PyPI,PYSEC-2026-2151,,2026-07-13T07:15:25.033843440Z,2026-02-21T06:17:00.910Z
+numpy,PyPI,GHSA-2fc2-6r4j-p65h,Numpy arbitrary file write via symlink attack,2024-10-01T21:25:39.590447Z,2022-05-14T01:08:34Z
+numpy,PyPI,GHSA-5545-2q6w-2gh6,NumPy NULL Pointer Dereference,2023-11-08T04:06:59.212424Z,2022-02-08T00:00:56Z
+numpy,PyPI,GHSA-6p56-wp2h-9hxr,NumPy Buffer Overflow (Disputed),2024-09-26T15:01:21.525444Z,2022-01-07T00:09:39Z
+numpy,PyPI,GHSA-9fq2-x9r6-wfmf,Numpy Deserialization of Untrusted Data,2026-07-06T15:30:15.818392869Z,2022-05-24T22:00:57Z
+numpy,PyPI,GHSA-cw6w-4rcx-xphc,Arbitrary file write in NumPy,2024-10-07T21:24:52.642615Z,2022-05-14T03:48:04Z
+numpy,PyPI,GHSA-f7c7-j99h-c22f,Buffer Copy without Checking Size of Input in NumPy,2023-11-08T04:06:59.274139Z,2022-02-08T00:00:56Z
+numpy,PyPI,GHSA-fpfv-jqm9-f5jm,Incorrect Comparison in NumPy,2023-11-08T04:06:07.388275Z,2021-12-18T00:00:41Z
+numpy,PyPI,GHSA-frgw-fgh6-9g52,Numpy missing input validation,2023-11-08T03:58:54.336802Z,2022-05-13T01:42:46Z
+numpy,PyPI,PYSEC-2017-1,,2023-11-08T03:58:54.336802Z,2017-08-15T16:29:00Z
+numpy,PyPI,PYSEC-2018-33,,2023-11-08T03:57:35.308828Z,2018-01-08T19:29:00Z
+numpy,PyPI,PYSEC-2018-34,,2023-11-08T03:57:35.369858Z,2018-01-08T19:29:00Z
+numpy,PyPI,PYSEC-2019-108,,2026-06-10T17:02:26.371473951Z,2019-01-16T05:29:00Z
+numpy,PyPI,PYSEC-2021-854,,2023-11-08T04:06:04.438690Z,2021-12-17T19:15:00Z
+numpy,PyPI,PYSEC-2021-855,,2023-11-08T04:06:07.388275Z,2021-12-17T19:15:00Z
+numpy,PyPI,PYSEC-2021-856,,2023-11-08T04:06:59.212424Z,2021-12-17T20:15:00Z
+numpy,PyPI,PYSEC-2021-857,,2023-11-08T04:06:59.274139Z,2021-12-17T20:15:00Z
+express,npm,GHSA-cm5g-3pgc-8rg4,Express ressource injection,2024-12-19T17:52:09Z,2024-10-29T18:30:37Z
+express,npm,GHSA-gpvr-g6gh-9mc2,No Charset in Content-Type Header in express,2023-11-08T03:57:43.877257Z,2018-10-23T17:22:54Z
+express,npm,GHSA-jj78-5fmv-mv28,Express Open Redirect vulnerability,2024-10-09T23:46:55Z,2024-10-03T21:31:05Z
+express,npm,GHSA-qw6h-vgh9-j6wx,express vulnerable to XSS via response.redirect(),2026-09-10T03:50:18.298562940Z,2024-09-10T19:41:04Z
+express,npm,GHSA-rv95-896h-c2vc,Express.js Open Redirect in malformed URLs,2026-09-10T03:50:10.750068508Z,2024-03-25T19:40:26Z
+lodash,npm,GHSA-29mw-wpgm-hmr9,Regular Expression Denial of Service (ReDoS) in lodash,2025-09-29T21:12:31.102523Z,2022-01-06T20:30:46Z
+lodash,npm,GHSA-35jh-r3h4-6jhm,Command Injection in lodash,2026-10-17T02:55:38.085813876Z,2021-05-06T16:05:51Z
+lodash,npm,GHSA-4xc9-xhrj-v574,Prototype Pollution in lodash,2025-08-12T21:55:35.778975Z,2019-02-07T18:16:48Z
+lodash,npm,GHSA-f23m-r3pf-42rh,"lodash vulnerable to prototype pollution via array-path bypass in `_.unset`, `_.omit`, and `_.pullAt",2026-11-03T15:45:08.465610798Z,2026-04-01T23:50:27Z
+lodash,npm,GHSA-fvqr-27wr-82fm,Prototype Pollution in lodash,2025-08-12T21:55:16.003066Z,2018-07-26T15:14:52Z
+lodash,npm,GHSA-jf85-cpcp-j695,Prototype Pollution in lodash,2026-09-10T03:47:55.238868631Z,2019-07-10T19:45:23Z
+lodash,npm,GHSA-p6mc-m468-83gw,Prototype Pollution in lodash,2025-08-12T21:56:17.174859Z,2020-07-15T19:15:48Z
+lodash,npm,GHSA-r5fr-rjxr-66jc,lodash vulnerable to Code Injection via `_.template` imports key names,2026-10-17T02:56:15.633068434Z,2026-04-01T23:51:12Z
+lodash,npm,GHSA-x5rq-j2xg-h7qm,Regular Expression Denial of Service (ReDoS) in lodash,2026-09-10T03:48:25.206281974Z,2019-07-19T16:13:07Z
+lodash,npm,GHSA-xxjr-mmjv-4gpg,"Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",2026-11-04T03:15:10.832238351Z,2026-01-21T23:01:22Z

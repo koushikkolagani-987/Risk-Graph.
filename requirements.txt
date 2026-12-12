@@ -1,0 +1,12 @@
+
+requests
+pandas
+numpy
+scipy
+semver
+pyspark
+networkx
+matplotlib
+streamlit
+plotly
+pytest
