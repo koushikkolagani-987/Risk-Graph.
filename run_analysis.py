@@ -10,86 +10,220 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 PIPELINE_STEPS = [
-    ("Data Processing", "src/processing/data_processor.py"),
-    ("Spark Analytics", "src/processing/spark_processor.py"),
-    ("Dependency Graph Analysis", "src/graph/dependency_graph.py"),
-    ("Vulnerability Matching", "src/risk/vulnerability_matcher.py"),
-    ("Risk Scoring", "src/risk/risk_scorer.py"),
-    ("Graph Visualization", "src/graph/visualize_graph.py"),
-    ("Data Validation", "src/processing/validate_pipeline.py"),
-    ("Data Quality Testing", "src/processing/data_quality.py")
+    # -----------------------------------------------------
+    # STAGE 1: DATA COLLECTION
+    # -----------------------------------------------------
+
+    (
+        "OSV Vulnerability Data Collection",
+        "src/data_collection/osv_collector.py"
+    ),
+
+    (
+        "GitHub Repository Data Collection",
+        "src/data_collection/github_collector.py"
+    ),
+
+    (
+        "Dependency Data Collection",
+        "src/data_collection/dependency_collector.py"
+    ),
+
+    # -----------------------------------------------------
+    # STAGE 2: DATA PROCESSING
+    # -----------------------------------------------------
+
+    (
+        "Data Processing",
+        "src/processing/data_processor.py"
+    ),
+
+    # -----------------------------------------------------
+    # STAGE 3: BIG DATA ANALYTICS
+    # -----------------------------------------------------
+
+    (
+        "Spark Analytics",
+        "src/processing/spark_processor.py"
+    ),
+
+    # -----------------------------------------------------
+    # STAGE 4: DEPENDENCY GRAPH ANALYSIS
+    # -----------------------------------------------------
+
+    (
+        "Dependency Graph Analysis",
+        "src/graph/dependency_graph.py"
+    ),
+
+    # -----------------------------------------------------
+    # STAGE 5: VULNERABILITY ANALYSIS
+    # -----------------------------------------------------
+
+    (
+        "Vulnerability Matching",
+        "src/risk/vulnerability_matcher.py"
+    ),
+
+    # -----------------------------------------------------
+    # STAGE 6: RISK SCORING
+    # -----------------------------------------------------
+
+    (
+        "Risk Scoring",
+        "src/risk/risk_scorer.py"
+    ),
+
+    # -----------------------------------------------------
+    # STAGE 7: GRAPH VISUALIZATION
+    # -----------------------------------------------------
+
+    (
+        "Graph Visualization",
+        "src/graph/visualize_graph.py"
+    ),
+
+    # -----------------------------------------------------
+    # STAGE 8: PIPELINE VALIDATION
+    # -----------------------------------------------------
+
+    (
+        "Data Validation",
+        "src/processing/validate_pipeline.py"
+    ),
+
+    # -----------------------------------------------------
+    # STAGE 9: DATA QUALITY TESTING
+    # -----------------------------------------------------
+
+    (
+        "Data Quality Testing",
+        "src/processing/data_quality.py"
+    )
 ]
+
 
 # =========================================================
 # PIPELINE EXECUTION
 # =========================================================
 
-print("\n" + "=" * 55)
-print("          RIS​​KGRAPH AUTOMATED PIPELINE")
-print("=" * 55)
+def run_pipeline():
 
-total_steps = len(PIPELINE_STEPS)
-completed_steps = []
+    print("\n" + "=" * 65)
+    print("          RISKGRAPH AUTOMATED ANALYTICS PIPELINE")
+    print("=" * 65)
 
-for index, (step_name, script) in enumerate(PIPELINE_STEPS, start=1):
+    total_steps = len(PIPELINE_STEPS)
+    completed_steps = []
 
-    print("\n")
-    print("=" * 55)
-    print(f"STEP {index}/{total_steps}: {step_name}")
-    print("=" * 55)
+    for index, (step_name, script) in enumerate(
+        PIPELINE_STEPS,
+        start=1
+    ):
 
-    script_path = BASE_DIR / script
+        print("\n")
+        print("=" * 65)
+        print(f"STEP {index}/{total_steps}: {step_name}")
+        print("=" * 65)
 
-    # Check script availability
-    if not script_path.exists():
-        print(f"\nERROR: Script not found: {script}")
-        sys.exit(1)
+        script_path = BASE_DIR / script
 
-    try:
-        result = subprocess.run(
-            [sys.executable, "-u", str(script_path)],
-            cwd=BASE_DIR,
-            check=False
-        )
+        # Check whether script exists.
+        if not script_path.exists():
 
-    except Exception as error:
-        print(f"\nERROR while executing {step_name}: {error}")
-        sys.exit(1)
+            print(f"\nERROR: Script not found: {script}")
 
-    # Stop pipeline if execution fails
-    if result.returncode != 0:
-        print("\n" + "!" * 55)
-        print(f"PIPELINE FAILED: {step_name}")
-        print(f"Exit code: {result.returncode}")
-        print("!" * 55)
-        sys.exit(result.returncode)
+            print("\nPipeline stopped.")
 
-    completed_steps.append(step_name)
+            return False
 
-    print(f"\nCOMPLETED: {step_name}")
+        print(f"\nExecuting: {script}")
+
+        try:
+
+            result = subprocess.run(
+                [
+                    sys.executable,
+                    "-u",
+                    str(script_path)
+                ],
+                cwd=BASE_DIR,
+                check=False
+            )
+
+        except KeyboardInterrupt:
+
+            print("\n\nPipeline interrupted by user.")
+
+            return False
+
+        except Exception as error:
+
+            print(f"\nERROR while executing {step_name}:")
+            print(error)
+
+            return False
+
+        # Stop if a stage fails.
+        if result.returncode != 0:
+
+            print("\n" + "!" * 65)
+            print(f"PIPELINE FAILED: {step_name}")
+            print(f"Exit code: {result.returncode}")
+            print("!" * 65)
+
+            return False
+
+        completed_steps.append(step_name)
+
+        print(f"\nCOMPLETED: {step_name}")
+
+
+    # =====================================================
+    # FINAL PIPELINE REPORT
+    # =====================================================
+
+    print("\n\n" + "=" * 65)
+    print("                 RISKGRAPH PIPELINE REPORT")
+    print("=" * 65)
+
+    print(f"\nTotal stages     : {total_steps}")
+    print(f"Completed stages : {len(completed_steps)}")
+    print(f"Failed stages    : {total_steps - len(completed_steps)}")
+
+    print("\nCompleted stages:")
+
+    for index, step in enumerate(
+        completed_steps,
+        start=1
+    ):
+
+        print(f"{index}. {step}")
+
+    print("\n" + "=" * 65)
+    print(" ALL PIPELINE STAGES COMPLETED SUCCESSFULLY!")
+    print("=" * 65)
+
+    print("\nRiskGraph analysis pipeline is ready.")
+
+    print(
+        "Data collection, processing, Spark analytics,\n"
+        "dependency analysis, vulnerability matching,\n"
+        "risk scoring, visualization and validation completed."
+    )
+
+    return True
 
 
 # =========================================================
-# FINAL PIPELINE REPORT
+# MAIN
 # =========================================================
 
-print("\n\n" + "=" * 55)
-print("          RIS​​KG​RAPH PIPELINE REPORT")
-print("=" * 55)
+if __name__ == "__main__":
 
-print(f"\nTotal stages     : {total_steps}")
-print(f"Completed stages : {len(completed_steps)}")
-print(f"Failed stages    : {total_steps - len(completed_steps)}")
+    success = run_pipeline()
 
-print("\nCompleted stages:")
+    if not success:
+        sys.exit(1)
 
-for index, step in enumerate(completed_steps, start=1):
-    print(f"{index}. {step}")
-
-print("\n" + "=" * 55)
-print(" ALL ANALYSIS STEPS COMPLETED SUCCESSFULLY!")
-print("=" * 55)
-
-print("\nRiskGraph analysis pipeline is ready.")
-print("Data processing, analytics, risk scoring,")
-print("visualization, validation and quality testing completed.")
+    sys.exit(0)

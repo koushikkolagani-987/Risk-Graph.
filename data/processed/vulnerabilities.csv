@@ -17,11 +17,13 @@ requests,PyPI,PYSEC-2026-1873,Requests `Session` object does not verify requests
 requests,PyPI,PYSEC-2026-2275,,2026-07-13T07:15:43.964902190Z,2026-03-25T17:16:52.970Z
 django,PyPI,GHSA-2655-q453-22f9,Django Allows Arbitrary URL Generation,2024-09-18T19:08:46.313528Z,2022-05-17T05:10:31Z
 django,PyPI,GHSA-296w-6qhq-gf92,Django denial of service via file upload naming,2025-02-19T05:35:45.525230Z,2022-05-14T02:05:08Z
+django,PyPI,GHSA-2f9m-qhxg-w5v5,Django: Potential denial of service in check_for_language(),2026-12-11T22:40:29.695602738Z,2026-08-04T18:31:27Z
 django,PyPI,GHSA-2f9x-5v75-3qv4,Django Denial-of-service possibility in truncatechars_html and truncatewords_html template filters,2024-11-27T05:25:46.502161Z,2019-01-04T17:50:00Z
 django,PyPI,GHSA-2gwj-7jmv-h26r,SQL Injection in Django,2025-02-21T05:41:10.759178Z,2022-04-13T00:00:33Z
 django,PyPI,GHSA-2hrw-hx67-34x6,Resource exhaustion in Django,2025-03-19T15:45:19.599334Z,2023-02-15T03:30:47Z
 django,PyPI,GHSA-2m34-jcjv-45xf,XSS in Django,2024-09-20T15:46:33.021684Z,2020-06-05T16:24:28Z
 django,PyPI,GHSA-2mcm-79hx-8fxw,Django has Observable Timing Discrepancy,2026-09-10T03:50:33.805951644Z,2026-02-03T15:30:23Z
+django,PyPI,GHSA-2q44-jvmf-fqjp,Django’s truncatechars_html and Truncator.chars() are vulnerable to cross-site scripting in HTML attributes,2026-12-12T00:45:18.828135611Z,2026-12-02T15:32:18Z
 django,PyPI,GHSA-337x-4q8g-prc5,Improper Input Validation in Django,2024-11-19T05:23:16.091248Z,2019-01-14T16:20:05Z
 django,PyPI,GHSA-33mw-q7rj-mjwj,Django has Inefficient Algorithmic Complexity,2026-09-10T03:50:59.357814374Z,2026-02-03T15:30:23Z
 django,PyPI,GHSA-37hp-765x-j95x,Django open redirect and possible XSS attack via user-supplied numeric redirect URLs,2024-09-18T16:25:30.395015Z,2019-01-04T17:50:26Z
@@ -52,6 +54,7 @@ django,PyPI,GHSA-6cw3-g6wv-c2xv,Infinite Loop in Django,2024-09-20T15:47:27.1554
 django,PyPI,GHSA-6g95-x6cj-mg4v,Django database denial-of-service with ModelMultipleChoiceField,2024-09-18T20:08:16.280518Z,2022-05-17T03:20:50Z
 django,PyPI,GHSA-6mx3-3vqg-hpp2,Django allows unprivileged users to read the password hashes of arbitrary accounts,2024-09-18T19:07:30.122563Z,2018-10-03T20:07:39Z
 django,PyPI,GHSA-6r97-cj55-9hrq,SQL Injection in Django,2025-02-21T05:50:19.980781Z,2019-08-16T14:00:34Z
+django,PyPI,GHSA-6v66-qxmf-99r3,Django cache poisoning via incorrect normalization of dot-segment request paths,2026-12-12T00:45:18.906388313Z,2026-12-02T15:32:19Z
 django,PyPI,GHSA-6w2r-r2m5-xq5w,Django is subject to SQL injection through its column aliases,2026-09-10T03:50:27.987884944Z,2025-09-08T18:31:31Z
 django,PyPI,GHSA-6wcr-wcqm-3mfh,Django settings leak in date template filter,2024-09-18T14:57:46.446861Z,2022-05-17T03:25:24Z
 django,PyPI,GHSA-6wgp-fwfm-mxp3,Django allows user sessions hijacking via an empty string in the session key,2024-09-17T15:22:38.801640Z,2022-05-17T03:29:56Z
@@ -66,6 +69,7 @@ django,PyPI,GHSA-7rp2-fm2h-wchj,Django Cross-site Scripting in AdminURLFieldWidg
 django,PyPI,GHSA-7wph-fc4w-wqp2,Improper date handling in Django,2026-06-28T22:56:22.588793567Z,2018-07-23T19:51:59Z
 django,PyPI,GHSA-7xr5-9hcq-chf9,Django Improper Output Neutralization for Logs vulnerability,2026-09-10T03:50:25.160016024Z,2025-06-05T03:30:58Z
 django,PyPI,GHSA-8498-2h75-472j,Django denial-of-service in django.utils.html.strip_tags(),2026-09-10T03:50:56.451814675Z,2024-12-06T12:30:47Z
+django,PyPI,GHSA-863v-qwvv-xg3r,Django admin changelist allows staff users to enumerate model values via reverse-relation lookups,2026-12-12T00:45:18.891935093Z,2026-12-02T15:32:18Z
 django,PyPI,GHSA-89hj-xfx5-7q66,Django Reuses Cached CSRF Token,2025-04-13T23:36:44.931707Z,2022-05-17T03:07:04Z
 django,PyPI,GHSA-8c5j-9r9f-c6w8,Information disclosure in Django,2025-02-21T05:29:59.213830Z,2022-01-12T19:21:10Z
 django,PyPI,GHSA-8cjm-8mp7-r2xf,Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling,2026-09-10T03:50:48.806230224Z,2026-06-03T15:30:43Z
@@ -83,12 +87,15 @@ django,PyPI,GHSA-9r8w-6x8c-6jr9,Django vulnerable to XSS on 500 pages,2024-09-18
 django,PyPI,GHSA-9v8h-57gv-qch6,Django vulnerable to Denial of Service via i18n middleware component,2024-11-18T16:26:20Z,2022-05-01T18:36:08Z
 django,PyPI,GHSA-9xg7-gg9m-rmq9,Django Admin Media Handler Vulnerable to Directory Traversal,2024-09-16T22:21:42.285753Z,2022-05-02T03:37:17Z
 django,PyPI,GHSA-c4qh-4vgv-qc6g,Django Denial-of-service in django.utils.text.Truncator,2024-09-20T16:24:57.221275Z,2019-08-06T01:43:29Z
+django,PyPI,GHSA-c7wh-8726-4mmj,Django vulnerable to SQL injection in range and in lookups involving percent signs,2026-12-12T00:45:17.826758430Z,2026-12-02T15:32:18Z
 django,PyPI,GHSA-c8c8-9472-w52h,Django Cross-site scripting Vulnerability,2024-09-17T15:22:20.617264Z,2022-05-14T02:46:13Z
+django,PyPI,GHSA-cc89-hg86-h2hx,Django’s BaseGeometryWidget allows log injection via crafted geometry values,2026-12-12T00:30:04.096021636Z,2026-11-03T18:31:00Z
 django,PyPI,GHSA-cqf7-ff9h-7967,Django ReDoS in validators.URLValidator,2024-09-18T16:24:53.504285Z,2022-05-17T00:48:30Z
 django,PyPI,GHSA-crhf-3pfg-w68w, Django: GDALRaster may over-read heap memory when constructed from bytes,2026-09-10T03:51:11.475072075Z,2026-07-07T15:32:57Z
 django,PyPI,GHSA-crhm-qpjc-cm64,Django CSRF Protection Bypass,2024-11-28T05:41:24.301301Z,2022-05-14T03:55:50Z
 django,PyPI,GHSA-f6f8-9mx6-9mx2,Django vulnerable to Denial of Service,2026-09-10T03:50:16.650505458Z,2024-07-10T06:33:52Z
 django,PyPI,GHSA-f7cm-ccfp-3q4r,Django Incorrectly Validates URLs,2025-02-19T05:28:12.165802Z,2022-05-14T02:09:22Z
+django,PyPI,GHSA-fh3p-824r-m74q,Django GIS RasterField allows arbitrary file creation at attacker-controlled locations,2026-12-12T00:45:18.474761480Z,2026-12-02T15:32:18Z
 django,PyPI,GHSA-fp6p-5xvw-m74f,Django User Enumeration Vulnerability,2024-09-18T14:57:57.828439Z,2022-05-17T01:09:58Z
 django,PyPI,GHSA-fr28-569j-53c4,Django Incorrect Default Permissions,2024-11-19T05:35:08.998992Z,2021-03-18T20:30:01Z
 django,PyPI,GHSA-frmv-pr5f-9mcr,Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.,2026-06-05T14:45:52.053173828Z,2025-11-05T15:31:07Z
@@ -96,6 +103,7 @@ django,PyPI,GHSA-fvgf-6h6h-3322,Django Directory Traversal via archive.extract,2
 django,PyPI,GHSA-fwr5-q9rx-294f,Improper query string handling in Django,2026-06-28T22:56:22.521053005Z,2018-07-23T19:51:40Z
 django,PyPI,GHSA-fxpg-gg9g-76gj,Cross-site scripting in django,2024-09-16T23:01:05.643092Z,2018-07-23T19:52:42Z
 django,PyPI,GHSA-g8xg-jgj6-49r3,Django is vulnerable to Denial of Service attack in formset ,2025-02-19T05:40:15.292590Z,2022-05-05T02:48:45Z
+django,PyPI,GHSA-gmp6-3w93-2w6x,Django OGRGeometry allows server-side requests to attacker-selected destinations via crafted GeoJSON CRS members,2026-12-12T00:30:04.091299399Z,2026-11-03T18:31:00Z
 django,PyPI,GHSA-gv98-g628-m9x5,Django Cross-site Scripting Vulnerability,2025-02-19T05:37:56.510945Z,2022-05-17T03:20:49Z
 django,PyPI,GHSA-gvg8-93h5-g6qq,Django has an SQL Injection issue,2026-09-10T03:50:35.312205758Z,2026-02-03T15:30:24Z
 django,PyPI,GHSA-h4hv-m4h4-mhwg,Django open redirect,2024-09-18T15:18:53.247955Z,2019-01-04T17:50:17Z
@@ -105,6 +113,7 @@ django,PyPI,GHSA-h7pc-vwp9-298g,Django: signed cookies are vulnerable to salt na
 django,PyPI,GHSA-h8gc-pgj2-vjm3,Django Denial-of-service in django.utils.text.Truncator,2025-11-04T20:42:38.556437Z,2023-11-03T06:36:30Z
 django,PyPI,GHSA-h95j-h2rv-qrg4,Django Cross-Site Request Forgery vulnerability,2024-09-16T22:22:09.722052Z,2018-07-23T19:51:19Z
 django,PyPI,GHSA-hmr4-m2h5-33qx,SQL injection in Django,2025-02-21T06:12:43.981276Z,2020-02-11T21:03:20Z
+django,PyPI,GHSA-hp5x-9rj6-742r,Django’s OGRGeometry.wkb allocates an undersized buffer for geometries larger than 4 GB,2026-12-12T00:45:17.833796062Z,2026-12-02T15:32:19Z
 django,PyPI,GHSA-hpr9-3m2g-3j9p,Django vulnerable to SQL injection in column aliases,2026-09-10T03:50:29.812162341Z,2025-10-01T21:31:21Z
 django,PyPI,GHSA-hvmf-r92r-27hr,Django allows unintended model editing,2024-11-19T05:33:19.050183Z,2019-12-04T21:26:28Z
 django,PyPI,GHSA-j3j3-jrfh-cm2w,Django Denial-of-service possibility with strip_tags,2024-09-18T16:08:36.203371Z,2022-05-14T02:06:52Z
@@ -131,6 +140,7 @@ django,PyPI,GHSA-pw27-w7w4-9qc7,Django XSS Vulnerability,2024-09-18T16:26:00.186
 django,PyPI,GHSA-pwjp-ccjc-ghwg,Django vulnerable to privilege abuse in GenericInlineModelAdmin,2026-09-10T03:51:02.784353570Z,2026-04-07T15:30:52Z
 django,PyPI,GHSA-q238-5cxm-5c9h,Django GeoDjango vulnerable to denial of service through deeply nested geometry collections,2026-10-12T14:45:06.559694358Z,2026-08-04T18:31:27Z
 django,PyPI,GHSA-q2jf-h9jm-m7p4,Django contains Uncontrolled Resource Consumption via cached header,2024-09-20T15:47:43.845538Z,2023-02-01T21:30:23Z
+django,PyPI,GHSA-q4vj-h54x-h77f,Django admin changelist allows related model data enumeration through pk alias lookups,2026-12-12T00:45:18.576079080Z,2026-12-02T15:32:18Z
 django,PyPI,GHSA-q5qw-4364-5hhm,Django Vulnerable to HTTP Response Splitting Attack,2025-02-19T05:41:17.309735Z,2022-05-17T00:48:30Z
 django,PyPI,GHSA-q7q2-qf2q-rw3w,Django Vulnerable to Cache Poisoning,2024-11-28T05:41:16.988361Z,2022-05-17T03:07:00Z
 django,PyPI,GHSA-q95w-c7qg-hrff,Django vulnerable to partial directory traversal via archives,2026-09-10T03:50:30.221015968Z,2025-10-01T21:31:22Z
